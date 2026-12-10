@@ -1,0 +1,144 @@
+{
+ "about": "The tuned look (lens, light, glow, motion blur) and per-country rules (flag colours, USA insets, India emblem) that tools/new-short.mjs builds every new short from.",
+ "look": {
+  "ambient": 0.93,
+  "sun": 1.82,
+  "sunFrom": [
+   -2.7,
+   2.1,
+   6.1
+  ],
+  "moonGain": 2.2,
+  "flagGain": 0.3,
+  "flagFlat": 0.71,
+  "flagRough": 1,
+  "subframes": 8,
+  "shutter": 0.6,
+  "glow": {
+   "threshold": [
+    0.62,
+    0.86
+   ],
+   "sat": 1.2,
+   "layers": [
+    [
+     20,
+     0.2
+    ]
+   ]
+  },
+  "thick": 0.02,
+  "stack": 0.0015,
+  "moonContrast": 0.8,
+  "moonBlur": 0.6,
+  "moonLimb": {
+   "min": 0.45,
+   "k": 0.5
+  },
+  "fov": 60,
+  "moonTurn": [
+   0.74508,
+   0.07051,
+   0.57984,
+   -0.32198
+  ]
+ },
+ "shots": [
+  {
+   "country": "India",
+   "flag": "in",
+   "emblem": {
+    "box": [
+     0.36,
+     0.3334,
+     0.28,
+     0.3333
+    ],
+    "scale": [
+     1.03,
+     1.145
+    ]
+   },
+   "flagColors": {
+    "#ff9933": "#f39a6e",
+    "#ffffff": "#e6e6e6",
+    "#128807": "#287541",
+    "#000088": "#5f6fb5"
+   }
+  },
+  {
+   "country": "Australia",
+   "flag": "au",
+   "flagColors": {
+    "#00008b": "#002f70",
+    "#ffffff": "#e4e5e5",
+    "#ff0000": "#f45a57"
+   }
+  },
+  {
+   "country": "Brazil",
+   "flag": "br",
+   "flagColors": {
+    "#309e3a": "#3fa638",
+    "#f8e509": "#ecc97c",
+    "#2b49a3": "#363e90",
+    "#ffffff": "#e4e4e4",
+    "#ffffef": "#e4e4e4",
+    "#f7ffff": "#e4e4e4"
+   }
+  },
+  {
+   "country": "United States of America",
+   "flag": "us",
+   "insets": [
+    {
+     "lon": [
+      -180,
+      -129
+     ],
+     "lat": [
+      50,
+      72
+     ],
+     "dx": -1750,
+     "dy": -1500,
+     "scale": 0.35
+    },
+    {
+     "lon": [
+      -161,
+      -154
+     ],
+     "lat": [
+      18,
+      23
+     ],
+     "dx": -600,
+     "dy": -1750
+    }
+   ],
+   "flagColors": {
+    "#bd3d44": "#cc5762",
+    "#192f5d": "#2b5682",
+    "#ffffff": "#e8e8e8"
+   }
+  },
+  {
+   "country": "Canada",
+   "flag": "ca",
+   "flagColors": {
+    "#d52b1e": "#f06450",
+    "#ffffff": "#e6e6e6"
+   }
+  },
+  {
+   "country": "Russia",
+   "flag": "ru",
+   "flagColors": {
+    "#0039a6": "#004fb9",
+    "#d52b1e": "#dd3104",
+    "#ffffff": "#d5d5d5"
+   }
+  }
+ ]
+}

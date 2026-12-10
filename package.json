@@ -1,0 +1,21 @@
+{
+  "name": "moon-vs-countries-skill",
+  "private": true,
+  "type": "module",
+  "description": "A Claude Code skill: one line like \"Moon vs Brazil vs Australia\" becomes a 9:16 Three.js short of the countries landing on the Moon at true relative size",
+  "license": "MIT",
+  "scripts": {
+    "short": "bash .claude/skills/moon-vs-countries/scripts/new-moon-short.sh"
+  },
+  "dependencies": {
+    "@fontsource/montserrat": "^5.1.0",
+    "@fontsource/open-sans": "^5.3.1",
+    "flag-icons": "^7.2.3",
+    "three": "0.160.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "playwright": "^1.48.0"
+  }
+}
